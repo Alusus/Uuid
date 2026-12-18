@@ -10,14 +10,14 @@
 
 ```
 اشمل "مـحا"؛
-مـحا.اشمل_حزمة("Alusus/Uuid@0.1"، "مـعرف_عالمي.أسس")؛
+مـحا.اشمل_حزمة("Alusus/Uuid@1.0"، "مـعرف_عالمي.أسس")؛
 ```
 
 </div>
 
 ```
 import "Apm";
-Apm.importPackage("Alusus/Uuid@0.1");
+Apm.importPackage("Alusus/Uuid@1.0");
 ```
 
 
@@ -95,7 +95,7 @@ function copy (dest: ref[uuid_t], src: ref[uuid_t]);
 </div>
 
 ```
-function parse (uuid: ptr[array[char]],uuid2: ref[uuid_t]): Int;
+function parse (uuid: ptr[array[Char]],uuid2: ref[uuid_t]): Int;
 ```
 
 ### اكتب_نصا unparse
@@ -110,7 +110,7 @@ function parse (uuid: ptr[array[char]],uuid2: ref[uuid_t]): Int;
 </div>
 
 ```
-function unparse (uuid: ref[uuid_t], out: ptr[array[char]]);
+function unparse (uuid: ref[uuid_t], out: ptr[array[Char]]);
 ```
 
 ### أهو_فارغ isNull
@@ -135,7 +135,7 @@ function isNull (uuid: ref[uuid_t]): Int;
 ```
 اشمل "مـتم/طـرفية"؛
 اشمل "مـحا"؛
-مـحا.اشمل_حزمة("Alusus/Uuid@0.1"، "مـعرف_عالمي.أسس")؛
+مـحا.اشمل_حزمة("Alusus/Uuid@1.0"، "مـعرف_عالمي.أسس")؛
 
 دالة اختبر {
     استخدم مـعرف_عالمي؛
@@ -143,7 +143,7 @@ function isNull (uuid: ref[uuid_t]): Int;
 
     عرف ع1: مـعرف؛
     عرف ع2: مـعرف؛
-    عرف نص: مصفوفة[محرف, 100]؛
+    متغير نص: مصفوفة[مـحرف, 100]؛
 
     // توليد معرف عشوائي.
     أنشئ(ع1)؛
@@ -193,7 +193,7 @@ function isNull (uuid: ref[uuid_t]): Int;
 ```
 import "Srl/Console";
 import "Apm";
-Apm.importPackage("Alusus/Uuid@0.1");
+Apm.importPackage("Alusus/Uuid@1.0");
 
 func test {
     use Uuid;
@@ -201,7 +201,7 @@ func test {
 
     def u1: uuid_t;
     def u2: uuid_t;
-    def str: array[char, 100];
+    var str: array[Char, 100];
 
     // Generate a random UUID.
     generate(u1);

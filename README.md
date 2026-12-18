@@ -9,7 +9,7 @@ Import the library as follows:
 
 ```
 import "Apm";
-Apm.importPackage("Alusus/Uuid@0.1");
+Apm.importPackage("Alusus/Uuid@1.0");
 ```
 
 ## Functions
@@ -46,14 +46,14 @@ function copy(destUuid: ref[uuid_t], srcUuid: ref[uuid_t]);
 
 Converts the uuid from a string to a uuid_t. Returns 0 on success, -1 otherwise.
 ```
-function parse(src: ptr[array[char]], dest: ref[uuid_t]): Int;
+function parse(src: ptr[array[Char]], dest: ref[uuid_t]): Int;
 ```
 
 ### unparse
 
 Converts the uuid from a uuid_t type to a string.
 ```
-function unparse(uuid: ref[uuid_t], out: ptr[array[char]]);
+function unparse(uuid: ref[uuid_t], out: ptr[array[Char]]);
 ```
 
 ### isNull
@@ -70,7 +70,7 @@ function isNull(uuid: ref[uuid_t]): Int;
 ```
 import "Srl/Console";
 import "Apm";
-Apm.importPackage("Alusus/Uuid@0.1");
+Apm.importPackage("Alusus/Uuid@1.0");
 
 func test {
     use Uuid;
@@ -78,7 +78,7 @@ func test {
 
     def u1: uuid_t;
     def u2: uuid_t;
-    def str: array[char, 100];
+    var str: array[Char, 100];
 
     // Generate a random UUID.
     generate(u1);

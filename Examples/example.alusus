@@ -1,6 +1,6 @@
 import "Srl/Console";
 import "Apm";
-Apm.importPackage("Alusus/Uuid@0.1");
+Apm.importPackage("Alusus/Uuid@1.0");
 
 func test {
     use Uuid;
@@ -9,7 +9,7 @@ func test {
     def u1: uuid_t;
     def u2: uuid_t;
 
-    def str: array[char, 100];
+    var str: array[Char, 100];
 
     generate (u1);
     unparse (u1, str~ptr);

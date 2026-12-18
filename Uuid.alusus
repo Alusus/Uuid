@@ -36,10 +36,10 @@ module Uuid {
     function copy (dest: ref[uuid_t], src: ref[uuid_t] );
     
     @expname[uuid_parse]
-    function parse (str: ptr[array[char]], out: ref[uuid_t]): Int;
+    function parse (str: ptr[array[Char]], out: ref[uuid_t]): Int;
     
     @expname[uuid_unparse]
-    function unparse (uuid: ref[uuid_t], out: ptr[array[char]]);
+    function unparse (uuid: ref[uuid_t], out: ptr[array[Char]]);
     
     @expname[uuid_is_null]
     function isNull (uuid: ref[uuid_t]): Int;
