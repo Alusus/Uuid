@@ -19,6 +19,8 @@
 
 import "libuuid.so.1";
 import "Srl/srl";
+import "Srl/Array";
+import "Srl/String";
 
 module Uuid {
     def uuid_t: alias array[Char, 16];
@@ -44,7 +46,7 @@ module Uuid {
     @expname[uuid_is_null]
     function isNull (uuid: ref[uuid_t]): Int;
 
-    func getBuildDependencies(): Array[String] {
-        return Array[String]({ String("libuuid.so.1") });
+    func getBuildDependencies(): Srl.Array[Srl.String] {
+        return Srl.Array[Srl.String]({ Srl.String("libuuid.so.1") });
     }
 }
